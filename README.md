@@ -211,6 +211,12 @@ python mcp_probe.py --call now-time-info
 node parity_check.mjs
 ```
 
+使用内置样例数据体验七个离线场景，无需安装 Python 或配置 Token。
+
+Run it now, within your browser:
+
+[![在 env.now 运行离线场景演示](https://env.now/badges/run-now.svg)](https://env.now/bash+python/gh/hujjun/mcd-saver-strategist?entrypoint=skills/mcd-saver-strategist/scripts/demo.py)
+
 ---
 
 ## 真实性对照表
